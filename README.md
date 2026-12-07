@@ -1,8 +1,6 @@
 # VNA Data Explorer
 
-A standalone Streamlit app for exploring VNA CSV measurements. The `data\`
-folder is kept on the Windows host for reference; the app loads its active
-datasets from the shared `datasets\` folder.
+A standalone Streamlit app for exploring VNA CSV measurements.
 
 ## Run on Windows
 
