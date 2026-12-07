@@ -1,0 +1,13 @@
+services:
+  vna-data-explorer:
+    build: .
+    ports:
+      - "8501:8501"
+    volumes:
+      - color-settings:/app/settings
+      - ./datasets:/app/datasets
+      - ./xlsx:/app/xlsx
+      - ./pdf:/app/pdf
+
+volumes:
+  color-settings:
